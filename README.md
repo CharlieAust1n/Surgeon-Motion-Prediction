@@ -1,7 +1,7 @@
 # Surgeon Motion Prediction for Delayed Telesurgery (ECE 542)
 
-Predicts the next 1 second of da Vinci tool motion from the last 2 seconds (JIGSAWS kinematics), adapts to an
-unseen surgeon from a 60 second clip, and compares against simple baselines. Final result: 3.59 mm tool-tip
+This project aims to predict the next 1 second of da Vinci tool motion from the last 2 seconds of data (JIGSAWS kinematics), adapt to an
+unseen surgeon from a 60 second clip, and compare against simple baselines. Final result obtained through experimentation: 3.59 mm tool-tip
 error at 500 ms for unseen surgeons, 17.1% below holding the delayed position (3-model ensemble).
 
 ## Setup
