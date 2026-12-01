@@ -2,7 +2,7 @@
 
 This project aims to predict the next 1 second of da Vinci tool motion from the last 2 seconds of data (JIGSAWS kinematics), adapt to an
 unseen surgeon from a 60 second clip, and compare against simple baselines. Final results obtained through experimentation: 3.59 mm tool-tip
-error at 500 ms for unseen surgeons, 17.1% below holding the delayed position (3-model ensemble).
+error at 500 ms for unseen surgeons, 17.1% below holding the delayed position.
 
 ## Setup
 
