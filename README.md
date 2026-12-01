@@ -1,7 +1,7 @@
 # Surgeon Motion Prediction for Delayed Telesurgery (ECE 542)
 
-Predicts the next 1 second of da Vinci tool motion from the last 2 seconds (JIGSAWS kinematics), adapts to an
-unseen surgeon from a 60 second clip, and compares against simple baselines. Final result: 3.59 mm tool-tip
+This project aims to predict the next 1 second of da Vinci tool motion from the last 2 seconds of data (JIGSAWS kinematics), adapt to an
+unseen surgeon from a 60 second clip, and compare against simple baselines. Final result obtained through experimentation: 3.59 mm tool-tip
 error at 500 ms for unseen surgeons, 17.1% below holding the delayed position (3-model ensemble).
 
 ## Setup
@@ -26,10 +26,10 @@ This runs the whole study and ends with a summary table at 500 ms. It trains the
 evaluates the 3-model ensemble and the single model, trains and evaluates the five ablations, and runs the
 direction-change analysis. It edits `config.py` between steps and puts it back to the final settings at the end.
 
-- **Time:** ~1 h per training run (8 folds) on an L4/T4 GPU, ~15-60 min per evaluation; everything ~10-12 h.
-  For the ensemble result only, set `STEPS = ("seeds", "ensemble")` at the top of `surgeon_prediction.py` (~3.5 h).
+- **Time:** ~1 hr per training run (8 folds) on an L4/T4 GPU, ~15-60 min per evaluation. Running everything will take ~10-12 hr.
+  For the ensemble result only, set `STEPS = ("seeds", "ensemble")` at the top of `surgeon_prediction.py` (~3.5 hr).
 - **Interrupted?** Run it again: finished folds and finished evaluations are skipped.
-- **Personalization study (Table 2):** add `"personalization"` to `STEPS` (~1.5 h more). The per-trial-token row
+- **Personalization study (Table 2):** add `"personalization"` to `STEPS` (~1.5 hr more). The per-trial-token row
   of Table 2 needs a separate training with `TOKEN_PER = "trial"` (see `surgeon_prediction.ipynb`, section 4).
 
 Where each result in the report comes from (`outputs` = `OUTPUT_DIR` in `config.py`):
@@ -81,3 +81,18 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 | `direction.py` | error by motion type (turn angle, start, stop, still) and gesture transitions |
 | `surgeon_prediction.ipynb` | runs everything on Google Colab |
 | `DECISIONS.md` | design decisions and results log |
+
+## Dataset and citations
+
+This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS). The dataset is not
+included in this repository; request it from its providers at Johns Hopkins University ([cirl.lcsr.jhu.edu](https://cirl.lcsr.jhu.edu/research/hmm/datasets/jigsaws_release/)).
+
+If you use this code with JIGSAWS, please cite the following papers, as requested by the dataset's
+authors:
+
+- **Dataset description:** Yixin Gao, S. Swaroop Vedula, Carol E. Reiley, Narges Ahmidi, Balakrishnan Varadarajan, Henry C. Lin, Lingling Tao, Luca Zappella, Benjam ́ın B ́ejar, David D. Yuh, Chi Chiung Grace Chen, Ren ́e Vidal, Sanjeev Khudanpur and Gregory D. Hager, The JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for Human Motion Modeling, In Modeling and Monitoring of Computer Assisted Interventions (M2CAI) – MICCAI Workshop, 2014
+  [[PDF](https://cirl.lcsr.jhu.edu/wp-content/uploads/2015/11/JIGSAWS.pdf)]
+  [[BibTeX](https://cirl.lcsr.jhu.edu/wp-content/uploads/dlm_uploads/2014/09/jigsaws.bib_.txt)]
+  
+- **Comparative results:** Narges Ahmidi, Lingling Tao, Shahin Sefati, Yixin Gao, Colin Lea, Benjamın Bejar Haro, Luca Zappella, Sanjeev Khudanpur, Rene Vidal, Fellow, IEEE, Gregory D. Hager, A Dataset and Benchmarks for Segmentation and Recognition of Gestures in Robotic Surgery,  Transaction of Biomedical Engineering, 2017.
+  [[IEEE](http://ieeexplore.ieee.org/document/7805258/)]
