@@ -96,4 +96,3 @@ authors:
   
 - **Comparative results:** Narges Ahmidi, Lingling Tao, Shahin Sefati, Yixin Gao, Colin Lea, Benjamın Bejar Haro, Luca Zappella, Sanjeev Khudanpur, Rene Vidal, Fellow, IEEE, Gregory D. Hager, A Dataset and Benchmarks for Segmentation and Recognition of Gestures in Robotic Surgery,  Transaction of Biomedical Engineering, 2017.
   [[IEEE](http://ieeexplore.ieee.org/document/7805258/)]
-  [[Free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559351/)]
