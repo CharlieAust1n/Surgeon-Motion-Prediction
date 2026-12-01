@@ -72,6 +72,7 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 |---|---|
 | `results/*` | result files and plots from the runs in the report |
 | `config.py` | all tunable settings |
+| `surgeon_prediction.ipynb` | runs everything on Google Colab |
 | `surgeon_prediction.py` | reproduces all results of the report with one command |
 | `data_loader.py` | reads kinematics and gesture labels |
 | `splits.py` | hold-one-surgeon-out folds: train / val / calibration / test |
@@ -82,7 +83,9 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 | `evaluate.py` | calibrates, scores model (or seed ensemble) vs baselines, writes the table and plot |
 | `personalization.py` | study: token use, best-possible token, calibration length/strength |
 | `direction.py` | error by motion type (turn angle, start, stop, still) and gesture transitions |
-| `surgeon_prediction.ipynb` | runs everything on Google Colab |
+| `requirements.txt` | all needed packages for project to run |
+| `.gitignore` | ignores the dataset so it can't exist on cloud and ignores any model .pt files |
+| `README.md` | overview of project and how to run |
 
 ## Dataset and citations
 
