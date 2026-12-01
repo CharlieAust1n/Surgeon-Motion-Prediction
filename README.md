@@ -81,3 +81,25 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 | `direction.py` | error by motion type (turn angle, start, stop, still) and gesture transitions |
 | `surgeon_prediction.ipynb` | runs everything on Google Colab |
 | `DECISIONS.md` | design decisions and results log |
+
+## Dataset and citations
+
+This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS). The dataset is not
+included in this repository; request it from its providers at Johns Hopkins University.
+
+If you use this code with JIGSAWS, please cite the following papers, as requested by the dataset's
+authors:
+
+- **Dataset description:** Y. Gao, S. S. Vedula, C. E. Reiley, N. Ahmidi, B. Varadarajan, H. C. Lin,
+  L. Tao, L. Zappella, B. Béjar, D. D. Yuh, C. C. G. Chen, R. Vidal, S. Khudanpur, and G. D. Hager,
+  "The JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for
+  Human Motion Modeling," in *Modeling and Monitoring of Computer Assisted Interventions (M2CAI) –
+  MICCAI Workshop*, 2014.
+  [[PDF](https://cirl.lcsr.jhu.edu/wp-content/uploads/2015/11/JIGSAWS.pdf)]
+  [[BibTeX](https://cirl.lcsr.jhu.edu/wp-content/uploads/dlm_uploads/2014/09/jigsaws.bib_.txt)]
+- **Comparative results:** N. Ahmidi, L. Tao, S. Sefati, Y. Gao, C. Lea, B. Béjar Haro, L. Zappella,
+  S. Khudanpur, R. Vidal, and G. D. Hager, "A Dataset and Benchmarks for Segmentation and Recognition
+  of Gestures in Robotic Surgery," *IEEE Transactions on Biomedical Engineering*, vol. 64, no. 9,
+  pp. 2025–2041, 2017.
+  [[IEEE](http://ieeexplore.ieee.org/document/7805258/)]
+  [[Free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559351/)]
