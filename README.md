@@ -26,10 +26,10 @@ This runs the whole study and ends with a summary table at 500 ms. It trains the
 evaluates the 3-model ensemble and the single model, trains and evaluates the five ablations, and runs the
 direction-change analysis. It edits `config.py` between steps and puts it back to the final settings at the end.
 
-- **Time:** ~1 h per training run (8 folds) on an L4/T4 GPU, ~15-60 min per evaluation; everything ~10-12 h.
-  For the ensemble result only, set `STEPS = ("seeds", "ensemble")` at the top of `surgeon_prediction.py` (~3.5 h).
+- **Time:** ~1 hr per training run (8 folds) on an L4/T4 GPU, ~15-60 min per evaluation. Running everything will take ~10-12 hr.
+  For the ensemble result only, set `STEPS = ("seeds", "ensemble")` at the top of `surgeon_prediction.py` (~3.5 hr).
 - **Interrupted?** Run it again: finished folds and finished evaluations are skipped.
-- **Personalization study (Table 2):** add `"personalization"` to `STEPS` (~1.5 h more). The per-trial-token row
+- **Personalization study (Table 2):** add `"personalization"` to `STEPS` (~1.5 hr more). The per-trial-token row
   of Table 2 needs a separate training with `TOKEN_PER = "trial"` (see `surgeon_prediction.ipynb`, section 4).
 
 Where each result in the report comes from (`outputs` = `OUTPUT_DIR` in `config.py`):
