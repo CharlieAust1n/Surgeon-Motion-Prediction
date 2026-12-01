@@ -90,16 +90,10 @@ included in this repository; request it from its providers at Johns Hopkins Univ
 If you use this code with JIGSAWS, please cite the following papers, as requested by the dataset's
 authors:
 
-- **Dataset description:** Y. Gao, S. S. Vedula, C. E. Reiley, N. Ahmidi, B. Varadarajan, H. C. Lin,
-  L. Tao, L. Zappella, B. Béjar, D. D. Yuh, C. C. G. Chen, R. Vidal, S. Khudanpur, and G. D. Hager,
-  "The JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for
-  Human Motion Modeling," in *Modeling and Monitoring of Computer Assisted Interventions (M2CAI) –
-  MICCAI Workshop*, 2014.
+- **Dataset description:** Yixin Gao, S. Swaroop Vedula, Carol E. Reiley, Narges Ahmidi, Balakrishnan Varadarajan, Henry C. Lin, Lingling Tao, Luca Zappella, Benjam ́ın B ́ejar, David D. Yuh, Chi Chiung Grace Chen, Ren ́e Vidal, Sanjeev Khudanpur and Gregory D. Hager, The JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for Human Motion Modeling, In Modeling and Monitoring of Computer Assisted Interventions (M2CAI) – MICCAI Workshop, 2014
   [[PDF](https://cirl.lcsr.jhu.edu/wp-content/uploads/2015/11/JIGSAWS.pdf)]
   [[BibTeX](https://cirl.lcsr.jhu.edu/wp-content/uploads/dlm_uploads/2014/09/jigsaws.bib_.txt)]
-- **Comparative results:** N. Ahmidi, L. Tao, S. Sefati, Y. Gao, C. Lea, B. Béjar Haro, L. Zappella,
-  S. Khudanpur, R. Vidal, and G. D. Hager, "A Dataset and Benchmarks for Segmentation and Recognition
-  of Gestures in Robotic Surgery," *IEEE Transactions on Biomedical Engineering*, vol. 64, no. 9,
-  pp. 2025–2041, 2017.
+  
+- **Comparative results:** Narges Ahmidi, Lingling Tao, Shahin Sefati, Yixin Gao, Colin Lea, Benjamın Bejar Haro, Luca Zappella, Sanjeev Khudanpur, Rene Vidal, Fellow, IEEE, Gregory D. Hager, A Dataset and Benchmarks for Segmentation and Recognition of Gestures in Robotic Surgery,  Transaction of Biomedical Engineering, 2017.
   [[IEEE](http://ieeexplore.ieee.org/document/7805258/)]
   [[Free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559351/)]
