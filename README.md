@@ -85,7 +85,7 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 ## Dataset and citations
 
 This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS). The dataset is not
-included in this repository; request it from its providers at Johns Hopkins University.
+included in this repository; request it from its providers at Johns Hopkins University ([cirl.lcsr.jhu.edu](https://cirl.lcsr.jhu.edu/research/hmm/datasets/jigsaws_release/)).
 
 If you use this code with JIGSAWS, please cite the following papers, as requested by the dataset's
 authors:
