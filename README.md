@@ -32,17 +32,18 @@ direction-change analysis. It edits `config.py` between steps and puts it back t
 - **Personalization study (Table 2):** add `"personalization"` to `STEPS` (~1.5 hr more). The per-trial-token row
   of Table 2 needs a separate training with `TOKEN_PER = "trial"` (see `surgeon_prediction.ipynb`, section 4).
 
-Where each result in the report comes from (`outputs` = `OUTPUT_DIR` in `config.py`):
+The results and plots from the runs in the report are in `results/`. Rerunning the code writes new results to
+`outputs/` (`OUTPUT_DIR` in `config.py`) instead. Trained models are not included (~1.5 GB); `python surgeon_prediction.py`
+retrains them.
 
-| Report | File |
-|---|---|
-| Table 1, Figure 2 (ensemble, baselines, error vs delay) | `outputs/results_film_ens3.csv`, `outputs/error_vs_delay_film_ens3.png` |
-| Table 1, single model | `outputs/results_film.csv` |
-| Figure 3 (per surgeon) | `outputs/results_film_ens3.csv` (500 ms rows) |
-| Table 2 (personalization) | `outputs/personalization.csv`, `outputs/personalization_film.csv` |
-| Table 3 (ablations) | `outputs_abl_<name>/results_film.csv` |
-| Table 4 (direction change) | `outputs/direction_film_ens3.csv`, `outputs/direction_film_ens3.png` |
-| Trained models | `outputs/`, `outputs_seed1/`, `outputs_seed2/` (`fold_B.pt` ... `fold_I.pt`) |
+| Report | Numbers | Plot |
+|---|---|---|
+| Table 1, Figure 3 (ensemble, baselines, error vs delay) | `results/results_film_ens3.csv` | `results/error_vs_delay_film_ens3.png` |
+| Table 1, single model | `results/results_film.csv` | `results/error_vs_delay_film.png` |
+| Figure 2 (per surgeon) | `results/results_film_ens3.csv` (500 ms rows) | in the report |
+| Table 2 (personalization) | `results/personalization.csv`, `results/personalization_film.csv`, `results/personalization_filmhead.csv` | `results/personalization_calibration.png`, `results/personalization_calibration_film.png`, `results/personalization_calibration_filmhead.png` |
+| Table 3 (ablations) | `results/<name>.csv` (`nogesture`, `nofilm`, `notoken`, `hist1s`, `hist4s`) | |
+| Table 4 (direction change) | `results/direction_film_ens3.csv` | `results/direction_film_ens3.png` |
 
 ## Running single steps
 
@@ -60,7 +61,8 @@ To test one surgeon first, set `FOLDS = ["B"]`.
 
 ## Google Colab
 
-Open `surgeon_prediction.ipynb` in Colab (Runtime -> GPU). Edit the paths in the setup cell to your Google Drive, run the
+Open `surgeon_prediction.ipynb` in Colab (Runtime -> GPU). Upload the repository folder to your Google Drive, put the `JIGSAWS/` 
+data folder inside it, and set `PROJECT` in the setup cell to the folder's path. Afterwards, run the
 setup section, then either the individual sections or section 8, which runs `surgeon_prediction.py`. Results are saved to
 Drive; after a disconnect, rerun the setup cells and the same cell (finished work is skipped).
 
@@ -68,7 +70,8 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 
 | File | Role |
 |---|---|
-| `config.py` | all tunable setting |
+| `results/*` | result files and plots from the runs in the report |
+| `config.py` | all tunable settings |
 | `surgeon_prediction.py` | reproduces all results of the report with one command |
 | `data_loader.py` | reads kinematics and gesture labels |
 | `splits.py` | hold-one-surgeon-out folds: train / val / calibration / test |
@@ -80,7 +83,6 @@ Drive; after a disconnect, rerun the setup cells and the same cell (finished wor
 | `personalization.py` | study: token use, best-possible token, calibration length/strength |
 | `direction.py` | error by motion type (turn angle, start, stop, still) and gesture transitions |
 | `surgeon_prediction.ipynb` | runs everything on Google Colab |
-| `DECISIONS.md` | design decisions and results log |
 
 ## Dataset and citations
 
@@ -94,5 +96,5 @@ authors:
   [[PDF](https://cirl.lcsr.jhu.edu/wp-content/uploads/2015/11/JIGSAWS.pdf)]
   [[BibTeX](https://cirl.lcsr.jhu.edu/wp-content/uploads/dlm_uploads/2014/09/jigsaws.bib_.txt)]
   
-- **Comparative results:** Narges Ahmidi, Lingling Tao, Shahin Sefati, Yixin Gao, Colin Lea, Benjamın Bejar Haro, Luca Zappella, Sanjeev Khudanpur, Rene Vidal, Fellow, IEEE, Gregory D. Hager, A Dataset and Benchmarks for Segmentation and Recognition of Gestures in Robotic Surgery,  Transaction of Biomedical Engineering, 2017.
+- **Comparative results:** Narges Ahmidi, Lingling Tao, Shahin Sefati, Yixin Gao, Colin Lea, Benjamin Bejar Haro, Luca Zappella, Sanjeev Khudanpur, Rene Vidal, Fellow, IEEE, Gregory D. Hager, A Dataset and Benchmarks for Segmentation and Recognition of Gestures in Robotic Surgery,  Transaction of Biomedical Engineering, 2017.
   [[IEEE](http://ieeexplore.ieee.org/document/7805258/)]
