@@ -37,12 +37,12 @@ The results and plots from the runs in the report are in `results/`. Rerunning t
 
 | Report | Numbers | Plot |
 |---|---|---|
-| Table 1, Figure 3 (ensemble, baselines, error vs delay) | `results/results_film_ens3.csv` | `results/error_vs_delay_film_ens3.png` |
-| Table 1, single model | `results/results_film.csv` | `results/error_vs_delay_film.png` |
-| Figure 2 (per surgeon) | `results/results_film_ens3.csv` (500 ms rows) | in the report |
-| Table 2 (personalization) | `results/personalization.csv`, `results/personalization_film.csv`, `results/personalization_filmhead.csv` | `results/personalization_calibration.png`, `results/personalization_calibration_film.png`, `results/personalization_calibration_filmhead.png` |
-| Table 3 (ablations) | `results/<name>.csv` (`nogesture`, `nofilm`, `notoken`, `hist1s`, `hist4s`) | |
-| Table 4 (direction change) | `results/direction_film_ens3.csv` | `results/direction_film_ens3.png` |
+| Table 1, Figure 3 (ensemble, baselines, error vs delay) | `results/main/results_film_ens3.csv` | `results/main/error_vs_delay_film_ens3.png` |
+| Table 1, single model | `results/main/results_film.csv` | `results/main/error_vs_delay_film.png` |
+| Figure 2 (per surgeon) | `results/main/results_film_ens3.csv` (500 ms rows) | `results/main/per_surgeon.png` |
+| Table 2 (personalization) | `results/personalization/personalization.csv`, `results/personalization/personalization_film.csv`, `results/personalization/personalization_filmhead.csv` | `results/personalization/personalization_calibration.png`, `results/personalization/personalization_calibration_film.png`, `results/personalization/personalization_calibration_filmhead.png` |
+| Table 3 (ablations) | `results/ablation/<name>.csv` (`nogesture`, `nofilm`, `notoken`, `hist1s`, `hist4s`) | |
+| Table 4 (direction change) | `results/main/direction_film_ens3.csv` | `results/main/direction_film_ens3.png` |
 
 ## Running single steps
 
