@@ -33,8 +33,7 @@ direction-change analysis. It edits `config.py` between steps and puts it back t
   of Table 2 needs a separate training with `TOKEN_PER = "trial"` (see `surgeon_prediction.ipynb`, section 4).
 
 The results and plots from the runs in the report are in `results/`. Rerunning the code writes new results to
-`outputs/` (`OUTPUT_DIR` in `config.py`) instead. Trained models are not included (~1.5 GB); `python surgeon_prediction.py`
-retrains them.
+`outputs/` (`OUTPUT_DIR` in `config.py`) instead.
 
 | Report | Numbers | Plot |
 |---|---|---|
